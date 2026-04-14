@@ -3,15 +3,15 @@
 <head>
     <title>Redirecting...</title>
     <script>
-        var url_a = "https://xsxedu.shinyapps.io/ab-test-version-a21/";
-        var url_b = "https://xsxedu.shinyapps.io/ab-test-version-b21/";
+        var url_a = "https://xsx3.shinyapps.io/ab-test-version-a3/";
+        var url_b = "https://xsx3.shinyapps.io/ab-test-version-b3/";
 
-        var assigned_url = localStorage.getItem('ab_test_version_v2');
+        var assigned_url = localStorage.getItem('ab_test_version_v3');
 
         if (!assigned_url) {
             var target_urls = [url_a, url_b];
             assigned_url = target_urls[Math.floor(Math.random() * target_urls.length)];
-            localStorage.setItem('ab_test_version_v2', assigned_url);
+            localStorage.setItem('ab_test_version_v3', assigned_url);
         }
 
         window.location.replace(assigned_url);
